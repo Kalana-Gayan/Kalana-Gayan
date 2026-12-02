@@ -1,13 +1,20 @@
 # Kalana Gayan
 
-**Applied AI · Computer Vision · Automation**
+**Full-Stack Developer · AI & Automation · CI/CD**
 
-I build practical AI and automation systems, with a focus on computer vision, data workflows, and tools that make repetitive work faster and more useful. My background in retail annotation informs how I approach these systems: start with the real workflow, understand the quality bar, and build for the people who will use the result.
+I build and ship web applications, APIs, and automation workflows. My experience spans **Laravel, Next.js, and Python**, alongside CI/CD practices and applied AI/computer vision. I combine hands-on development with practical domain experience in retail annotation to create software that fits real workflows—from the data and backend through to the user-facing product and deployment.
+
+## Technical strengths
+
+- **Web development:** Laravel, Next.js
+- **Programming and automation:** PHP, JavaScript/TypeScript, Python
+- **AI and computer vision:** YOLO, data preparation, model-assisted annotation, RAG applications
+- **Delivery and operations:** CI/CD, API integration, deployment workflows
 
 ## Selected work
 
 ### AI Retail Shelf Detector
-An end-to-end computer-vision project for detecting and segmenting retail shelves. The project covers data preparation, model training, and an interactive demo.
+An end-to-end computer-vision project for detecting and segmenting retail shelves, covering data preparation, model training, and an interactive demo.
 
 - **Model:** YOLOv8-Seg
 - **Demo:** [Try it on Hugging Face Spaces](https://huggingface.co/spaces/Gayan32/Rack_Detector)
@@ -32,7 +39,7 @@ A data workflow that collects product listings, calculates discounts, writes res
 
 ## How I work
 
-I connect domain knowledge with implementation: map the workflow, identify where automation helps, and build a complete path from input data to a usable result. My projects span data preparation, model-assisted workflows, APIs, and user-facing demos.
+I take projects from problem definition through implementation and delivery. I value clear architecture, maintainable code, automation where it reduces repetitive effort, and CI/CD practices that make changes safer to ship.
 
 ## Contact
 
